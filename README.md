@@ -30,7 +30,7 @@ I built this project to practice Python fundamentals while also focusing on maki
 
 2. Clone this repository:
 
-   git clone <repository-url>
+   git clone https://github.com/vidhipatel2327/python-todo-cli.git
 
 3. Open the project folder:
 
